@@ -1,7 +1,82 @@
 {
-  "updatedAt": "2026-12-19T11:16:05.711Z",
+  "updatedAt": "2026-12-19T20:44:16.745Z",
   "totalArticles": 150,
   "articles": [
+    {
+      "id": "FuZC1mcnVzdHJhdGVkLw",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "snippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "pubDate": "2026-12-19T20:43:28.000Z",
+      "timestamp": 1797713008000,
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceIcon": "📰",
+      "category": "news",
+      "lang": "en",
+      "imageUrl": null,
+      "readingTime": "1 min read"
+    },
+    {
+      "id": "RzLWNvbXBldGl0b3JzLw",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "pubDate": "2026-12-19T20:05:57.000Z",
+      "timestamp": 1797710757000,
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceIcon": "📰",
+      "category": "news",
+      "lang": "en",
+      "imageUrl": null,
+      "readingTime": "1 min read"
+    },
+    {
+      "id": "5ZWFyLWVuZC1yZXZpZXc",
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "snippet": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the pu...",
+      "pubDate": "2026-12-19T15:00:00.000Z",
+      "timestamp": 1797692400000,
+      "sourceId": "theverge-ai",
+      "sourceName": "The Verge AI",
+      "sourceIcon": "⚡",
+      "category": "news",
+      "lang": "en",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "readingTime": "1 min read"
+    },
+    {
+      "id": "Ni1haS1lcGljLWdhbWVz",
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "snippet": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully craft...",
+      "pubDate": "2026-12-19T14:00:00.000Z",
+      "timestamp": 1797688800000,
+      "sourceId": "theverge-ai",
+      "sourceName": "The Verge AI",
+      "sourceIcon": "⚡",
+      "category": "news",
+      "lang": "en",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "readingTime": "1 min read"
+    },
+    {
+      "id": "1pbnN0YWxsZXItMjAyNg",
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Mira Murati and AI computers a...",
+      "pubDate": "2026-12-19T13:00:00.000Z",
+      "timestamp": 1797685200000,
+      "sourceId": "theverge-ai",
+      "sourceName": "The Verge AI",
+      "sourceIcon": "⚡",
+      "category": "news",
+      "lang": "en",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "readingTime": "1 min read"
+    },
     {
       "id": "aXR5LWFwb2NhbHlwc2Uv",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -184,7 +259,7 @@
     },
     {
       "id": "bWV0YS1uYW8tZGVpeGEv",
-      "title": "Brasileiros querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
+      "title": "As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
       "link": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
       "snippet": "Botão do Muse está na tela de mais de 140 milhões de brasileiros (arte: Vitor Pádua/Tecnoblog) Resumo IA As buscas sobre como tirar o Muse do WhatsApp subiram mais de 5.000% no Google desde o lançamento, em 3 de dezembro. O máximo que dá para fazer é desconectar a conta do Muse; ...",
       "pubDate": "2026-12-18T19:30:00.000Z",
@@ -1143,21 +1218,6 @@
       "readingTime": "1 min read"
     },
     {
-      "id": "50dW0tZW5jcnlwdGlvbg",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "snippet": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her exte...",
-      "pubDate": "2026-12-17T15:00:00.000Z",
-      "timestamp": 1797519600000,
-      "sourceId": "theverge-ai",
-      "sourceName": "The Verge AI",
-      "sourceIcon": "⚡",
-      "category": "news",
-      "lang": "en",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "readingTime": "1 min read"
-    },
-    {
       "id": "Vyb3MtbmEtYW1hem9uLw",
       "title": "Novo bundle do Nintendo Switch 2 surge em até 12x sem juros na Amazon",
       "link": "https://tecnoblog.net/achados/novo-bundle-do-nintendo-switch-2-surge-em-ate-12x-sem-juros-na-amazon/",
@@ -1185,21 +1245,6 @@
       "category": "news",
       "lang": "pt",
       "imageUrl": "https://files.tecnoblog.net/wp-content/uploads/2026/12/meta-muse-portugues-3-edited-1060x645.jpg",
-      "readingTime": "1 min read"
-    },
-    {
-      "id": "td2hhdC1hbmQtd2hlbi8",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "snippet": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "pubDate": "2026-12-17T14:30:22.000Z",
-      "timestamp": 1797517822000,
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "sourceIcon": "📰",
-      "category": "news",
-      "lang": "en",
-      "imageUrl": null,
       "readingTime": "1 min read"
     },
     {
@@ -1248,21 +1293,6 @@
       "readingTime": "1 min read"
     },
     {
-      "id": "uZy1zaG9wcGluZy1sYXc",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "snippet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their...",
-      "pubDate": "2026-12-17T13:30:00.000Z",
-      "timestamp": 1797514200000,
-      "sourceId": "theverge-ai",
-      "sourceName": "The Verge AI",
-      "sourceIcon": "⚡",
-      "category": "news",
-      "lang": "en",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "readingTime": "1 min read"
-    },
-    {
       "id": "bWFnYXppbmUtbHVpemEv",
       "title": "Galaxy S25 (256 GB) cai de preço com cupom em oferta no Magazine Luiza",
       "link": "https://tecnoblog.net/achados/galaxy-s25-256-gb-cai-de-preco-com-cupom-em-oferta-no-magazine-luiza/",
@@ -1288,21 +1318,6 @@
       "sourceName": "MIT Tech Review AI",
       "sourceIcon": "🏛️",
       "category": "research",
-      "lang": "en",
-      "imageUrl": null,
-      "readingTime": "1 min read"
-    },
-    {
-      "id": "yb3VuZC1haS12aWRlby8",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "snippet": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "pubDate": "2026-12-17T04:53:24.000Z",
-      "timestamp": 1797483204000,
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "sourceIcon": "📰",
-      "category": "news",
       "lang": "en",
       "imageUrl": null,
       "readingTime": "1 min read"
@@ -1470,21 +1485,6 @@
       "category": "news",
       "lang": "pt",
       "imageUrl": "https://files.tecnoblog.net/wp-content/uploads/2026/12/hugo-barra-meta-muse-1060x596.jpg",
-      "readingTime": "1 min read"
-    },
-    {
-      "id": "FpLWdsYXNzZXMtbXVzZQ",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "snippet": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, ...",
-      "pubDate": "2026-12-16T18:30:00.000Z",
-      "timestamp": 1797445800000,
-      "sourceId": "theverge-ai",
-      "sourceName": "The Verge AI",
-      "sourceIcon": "⚡",
-      "category": "news",
-      "lang": "en",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "readingTime": "1 min read"
     },
     {
