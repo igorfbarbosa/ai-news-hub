@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-26T12:10:08.450Z",
+  "updatedAt": "2026-12-26T21:14:19.627Z",
   "totalArticles": 150,
   "articles": [
+    {
+      "id": "zZXJzLXB1c2gtYmFjay8",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "snippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "pubDate": "2026-12-26T18:25:12.000Z",
+      "timestamp": 1798309512000,
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceIcon": "📰",
+      "category": "news",
+      "lang": "en",
+      "imageUrl": null,
+      "readingTime": "1 min read"
+    },
     {
       "id": "YmVjYW1lLWEtdGhpbmcv",
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -1453,21 +1468,6 @@
       "sourceName": "Hugging Face Blog",
       "sourceIcon": "🤗",
       "category": "opensource",
-      "lang": "en",
-      "imageUrl": null,
-      "readingTime": "1 min read"
-    },
-    {
-      "id": "ZWFzZWQtYWktbW9kZWwv",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "snippet": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "pubDate": "2026-12-21T18:05:35.000Z",
-      "timestamp": 1797876335000,
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "sourceIcon": "📰",
-      "category": "news",
       "lang": "en",
       "imageUrl": null,
       "readingTime": "1 min read"
